@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --fonte-titulo: 'Playfair Display', Georgia, serif;
+    --fonte-corpo: 'Raleway', system-ui, sans-serif;
+    --fonte-suave: 'Quicksand', system-ui, sans-serif;
+    --fonte-citacao: 'Lora', Georgia, serif;
+
+    --bs-body-font-family: var(--fonte-corpo);
+}
+
+/*CLARO*/
+:root,
+[data-bs-theme="light"] {
+    --bs-body-bg: #bea38b;
+    --bs-body-color: #3E2723;
+    --bs-heading-color: #2E1B17;
+    --bs-border-color: #7c5d44;
+
+    --bs-primary: #6D4C41;
+    --bs-primary-rgb: 93, 64, 55;
+
+    --bs-secondary: #4E342E;
+    --bs-secondary-rgb: 78, 52, 46;
+
+    --bs-link-color: #6D4C41;
+    --bs-link-hover-color: #92735a;
+}
+
+/* CARDS */
+[data-bs-theme="light"] .card {
+    --bs-card-bg: #eed6c3;
+    --bs-card-border-color: #7c5d44;
+}
+
+/*NAVBAR*/
+[data-bs-theme="light"] .navbar {
+    --bs-navbar-color: #f0ddcc;
+    --bs-navbar-hover-color: #92735a;
+    --bs-navbar-active-color: #f0ddcc;
+    --bs-navbar-brand-color: #f0ddcc;
+    --bs-navbar-brand-hover-color: #92735a;
+
+    background-color: #644228;
+}
+
+/* botoes */
+[data-bs-theme="light"] .btn-primary {
+    --bs-btn-bg: #2E1B17;
+    --bs-btn-border-color: #2E1B17;
+    --bs-btn-color: #f0ddcc;
+
+    --bs-btn-hover-bg: #92735a;
+    --bs-btn-hover-border-color: #92735a;
+    --bs-btn-hover-color: #2E1B17;
+
+    --bs-btn-active-bg: #92735a;
+    --bs-btn-active-border-color: #92735a;
+    --bs-btn-active-color: #2E1B17;
+}
+
+[data-bs-theme="light"] .btn-outline-primary {
+    --bs-btn-bg: none;
+    --bs-btn-border-color: #2E1B17;
+    --bs-btn-color: #2E1B17;
+
+    --bs-btn-hover-bg: #2E1B17;
+    --bs-btn-hover-border-color: #2E1B17;
+    --bs-btn-hover-color: #f0ddcc;
+
+    --bs-btn-active-bg: #92735a;
+    --bs-btn-active-border-color: #92735a;
+    --bs-btn-active-color: #2E1B17;
+}
+
+[data-bs-theme="light"] #farol {
+    --bs-body-color: #f0ddcc;
+    --bs-heading-color: #bea188;
+    --bs-card-bg: #241813;
+}
+
+[data-bs-theme="light"] .badge {
+    color: #4E342E;
+}
+
+[data-bs-theme="light"] .progress-bar {
+    background-color: #74524a;
+}
+
+[data-bs-theme="light"] footer {
+    --bs-navbar-color: #f0ddcc;
+    background-color: #644228;
+}
+
+[data-bs-theme="light"] #Tema {
+    --bs-btn-bg: none;
+    --bs-btn-border-color: #2E1B17;
+    --bs-btn-color: #2E1B17;
+
+    --bs-btn-hover-bg: #2E1B17;
+    --bs-btn-hover-border-color: #2E1B17;
+    --bs-btn-hover-color: #f0ddcc;
+
+    --bs-btn-active-bg: #92735a;
+    --bs-btn-active-border-color: #92735a;
+    --bs-btn-active-color: #2E1B17;
+}
+
+/*ESCURO */
+[data-bs-theme="dark"] {
+    --bs-body-bg: #241813;
+    --bs-body-color: #d4c3b6;
+    --bs-heading-color: #a88467;
+    --bs-border-color: #160b02;
+    /*arrumar*/
+
+    --bs-primary: #6F5642;
+    --bs-primary-rgb: 111, 86, 66;
+
+
+    --bs-secondary: #BCAAA4;
+    --bs-secondary-rgb: 215, 204, 200;
+
+    --bs-link-color: #6D4C41;
+    --bs-link-hover-color: #92735a;
+}
+
+/*CARDS*/
+[data-bs-theme="dark"] .card {
+    --bs-card-bg: #745b47;
+    --bs-card-border-color: #745b47;
+}
+
+[data-bs-theme="dark"] h3 {
+    color: #ddbca1;
+}
+
+
+/*  NAVBAR  */
+[data-bs-theme="dark"] .navbar {
+    --bs-navbar-color: #f0ddcc;
+    --bs-navbar-hover-color: #92735a;
+    --bs-navbar-active-color: #f0ddcc;
+    --bs-navbar-brand-color: #f0ddcc;
+    --bs-navbar-brand-hover-color: #92735a;
+
+    background-color: #4e321d;
+}
+
+/* BOTOES*/
+[data-bs-theme="dark"] #verProjetos {
+    --bs-btn-bg: #92735a;
+    --bs-btn-border-color: #2E1B17;
+    --bs-btn-color: #f0ddcc;
+
+    --bs-btn-hover-bg: #745842;
+    --bs-btn-hover-border-color: #745842;
+    --bs-btn-hover-color: #2E1B17;
+
+    --bs-btn-active-bg: #92735a;
+    --bs-btn-active-border-color: #92735a;
+    --bs-btn-active-color: #2E1B17;
+}
+
+[data-bs-theme="dark"] .btn-primary {
+    --bs-btn-bg: #2E1B17;
+    --bs-btn-border-color: #2E1B17;
+    --bs-btn-color: #f0ddcc;
+
+    --bs-btn-hover-bg: #92735a;
+    --bs-btn-hover-border-color: #92735a;
+    --bs-btn-hover-color: #2E1B17;
+
+    --bs-btn-active-bg: #92735a;
+    --bs-btn-active-border-color: #92735a;
+    --bs-btn-active-color: #2E1B17;
+}
+
+[data-bs-theme="dark"] #quemEu {
+    --bs-btn-bg: none;
+    --bs-btn-border-color: #a38770;
+    --bs-btn-color: #a38770;
+
+    --bs-btn-hover-bg: #745842;
+    --bs-btn-hover-border-color: #2E1B17;
+    --bs-btn-hover-color: #f0ddcc;
+
+    --bs-btn-active-bg: #92735a;
+    --bs-btn-active-border-color: #92735a;
+    --bs-btn-active-color: #2E1B17;
+}
+
+[data-bs-theme="dark"] .btn-outline-primary {
+    --bs-btn-bg: none;
+    --bs-btn-border-color: #2E1B17;
+    --bs-btn-color: #2E1B17;
+
+    --bs-btn-hover-bg: #2E1B17;
+    --bs-btn-hover-border-color: #2E1B17;
+    --bs-btn-hover-color: #f0ddcc;
+
+    --bs-btn-active-bg: #92735a;
+    --bs-btn-active-border-color: #92735a;
+    --bs-btn-active-color: #2E1B17;
+}
+
+[data-bs-theme="dark"] #farol {
+    --bs-body-color: #4E342E;
+    --bs-card-bg: #d3b59b;
+}
+
+/*pq é h3 e os h3 estao claro, mas esse precisa ser escuro*/
+[data-bs-theme="dark"] #participeiFarol {
+    color: #3d2721;
+}
+
+[data-bs-theme="dark"] .badge {
+    color: #f0ddcc;
+}
+
+[data-bs-theme="dark"] .progress-bar {
+    background-color: #634229;
+}
+
+[data-bs-theme="dark"] footer {
+    color: #f0ddcc;
+    background-color: #4e321d;
+}
+
+[data-bs-theme="dark"] #Tema {
+    --bs-btn-bg: none;
+    --bs-btn-border-color: #2E1B17;
+    --bs-btn-color: #2E1B17;
+
+    --bs-btn-hover-bg: #2E1B17;
+    --bs-btn-hover-border-color: #2E1B17;
+    --bs-btn-hover-color: #f0ddcc;
+
+    --bs-btn-active-bg: #92735a;
+    --bs-btn-active-border-color: #92735a;
+    --bs-btn-active-color: #2E1B17;
+}
+
+
+body {
+    font-family: var(--fonte-corpo);
+    transition: background-color .25s ease, color .25s ease;
+}
+
+/* títulos */
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: var(--fonte-titulo);
+}
+
+/* navbar, botões, badges e leads*/
+.navbar-brand, .nav-link, .btn, .badge, .lead {
+    font-family: var(--fonte-suave);
+}
+
+.carousel {
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    height: 500px;
+    width: 300px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.souza {
+    color: #c99c78;
+}
